@@ -5,12 +5,22 @@ const {JSDOM}=require('jsdom');
 const html=fs.readFileSync('database.html','utf8');
 const dom=new JSDOM(html,{url:'https://example.org/database.html?view=matrix',runScripts:'outside-only',pretendToBeVisual:true});
 const w=dom.window;
+// The research release loads gzip-compressed sources asynchronously. Supply
+// the browser-compatible streaming primitives from Node for this DOM test.
+w.atob=globalThis.atob;
+w.Blob=globalThis.Blob;
+w.Response=globalThis.Response;
+w.DecompressionStream=globalThis.DecompressionStream;
 w.HTMLElement.prototype.scrollIntoView=function(){};
 const files=['data/coded-cases.js','data/matrix-codes.js','js/bm25.js','data/episode-search.js','js/main.js','js/database-next.js'];
 for(const name of files){
   console.log('Evaluating',name);
   w.eval(fs.readFileSync(name,'utf8'));
 }
+// Wait until the data loader has resolved and the UI initialization has run.
+(async function () {
+  await Promise.all([w.EXPOSE_CODED_READY,w.EXPOSE_SEARCH_INDEX_READY]);
+  await new Promise(resolve=>setTimeout(resolve,0));
 // Search controls are above both result collections, and every original
 // filter remains available after the layout change.
 const evidenceView=w.document.getElementById('evidence-view');
@@ -91,3 +101,4 @@ assert(!showEmpty.checked,'NO DATA-only categories hidden by default');
 
 console.log('UI smoke test passed: '+w.document.querySelectorAll('#mx-table td').length+' matrix cells and real evidence drill-down.');
 w.close();
+})().catch(error=>{console.error(error);process.exitCode=1;w.close();});
