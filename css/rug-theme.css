@@ -1,132 +1,137 @@
-/* EXPOSE — University of Groningen-inspired editorial palette.
-   The official UG palette: red #DC002D, black, white; secondary purple
-   #772D68, cyan #009CEF, aqua #35B6B4, pink #EC6581,
-   green #60B669 and yellow #FFDC64.
-   This independent research-site styling is not an official UG identity.
-   Keep semantic colours in the database and world map distinct. */
+/* EXPOSE | RUG-inspired palette without purple.
+   Charcoal / near-black backgrounds with Groningen red and accessible
+   cyan, aqua and yellow accents. Research data retains distinct status colours.
+   Independent EXPOSE project; this is not an official UG visual identity. */
 :root{
- --rug-red:#dc002d;--rug-purple:#772d68;--rug-cyan:#009cef;
+ --rug-red:#dc002d;--rug-charcoal:#252b31;--rug-cyan:#009cef;
  --rug-aqua:#35b6b4;--rug-pink:#ec6581;--rug-green:#60b669;
- --rug-yellow:#ffdc64;--rug-deep:#24152a;
- --navy:#24152a;--navy-2:#34213c;--navy-3:#772d68;
- --ink:#221e26;--muted:#595460;--bg:#f8f7f9;--card:#fff;--line:#e7e1e9;
- --amber:#dc002d;--amber-d:#ae0024;--blue:#a9002a;
- --shadow:0 14px 36px rgba(36,21,42,.095);
+ --rug-yellow:#ffdc64;--rug-deep:#171b20;
+ --navy:#171b20;--navy-2:#252a30;--navy-3:#252b31;
+ --ink:#20252a;--muted:#586169;--bg:#f6f8f9;--card:#fff;--line:#e1e6e9;
+ --amber:#dc002d;--amber-d:#ae0024;--blue:#ab002b;
+ --shadow:0 14px 36px rgba(19,32,40,.095);
 }
 body{background:var(--bg);color:var(--ink)}
 h1,h2,h3{color:var(--ink)}
-a{color:#a9002a}
+a{color:#ab002b}
 a:hover{color:#82001f}
 .container{max-width:1160px}
 .site-header{
  background:rgba(255,255,255,.97);
  border-bottom:3px solid var(--rug-red);
- box-shadow:0 3px 18px rgba(36,21,42,.07)
+ box-shadow:0 3px 18px rgba(19,32,40,.07)
 }
-.menu a{color:#302433}
-.menu a:hover{color:#8d0030;background:#faedf3}
+.menu a{color:#28343a}
+.menu a:hover{color:#ab002b;background:#f4f7f8}
 .menu a[aria-current="page"]{background:var(--rug-red);color:#fff}
-.menu .cta a{border-color:#d9c5d4}
-.menu-toggle{color:#2c2230;border-color:#cdbecb}
+.menu .cta a{border-color:#cbd8dc}
+.menu-toggle{color:#263238;border-color:#bdccd1}
 .brand img{height:42px}
 .eyebrow{color:#ae0024}
-.lead{color:#57505e}
+.lead{color:#56616a}
 .hero{
  position:relative;
  background:
-  radial-gradient(650px 460px at 96% 8%,rgba(119,45,104,.75),transparent 80%),
+  radial-gradient(650px 460px at 96% 8%,rgba(38,63,74,.73),transparent 80%),
   radial-gradient(570px 450px at 85% 110%,rgba(0,156,239,.15),transparent 79%),
-  linear-gradient(135deg,#231428 0%,#351e3c 55%,#522647 100%);
- color:#f9f6fb;
+  linear-gradient(135deg,#101418 0%,#1d242b 55%,#303b43 100%);
+ color:#f7fbfc;
  border-bottom:5px solid var(--rug-red);
 }
 .hero h1{color:#fff}
-.hero .expansion{color:#f5e9f3}
+.hero .expansion{color:#e8f2f7}
 .hero .expansion b{color:#ffdc64}
-.hero .lead{color:#f0e7f0}
+.hero .lead{color:#dfeaf0}
 .hero .logo-big{filter:drop-shadow(0 5px 18px rgba(0,0,0,.16))}
 .hero-art img{filter:drop-shadow(0 22px 32px rgba(0,0,0,.15))}
 .hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.76)}
 .hero .btn-ghost:hover{background:rgba(255,255,255,.13);color:#fff}
 .hero .btn-primary{box-shadow:0 9px 28px rgba(220,0,45,.26)}
 .page-hero{
- background:linear-gradient(115deg,#fff 0%,#fbf5fa 60%,#f6eaf1 100%);
- color:#2a2130;border-bottom:3px solid var(--rug-red)
+ background:linear-gradient(115deg,#fff 0%,#f7fafb 60%,#e7f3f6 100%);
+ color:#253039;border-bottom:3px solid var(--rug-red)
 }
-.page-hero h1{color:#251b2a}
-.page-hero .tagline{color:#a9002a}
-.page-hero .lead{color:#524a56}
+.page-hero h1{color:#20282e}
+.page-hero .tagline{color:#ab002b}
+.page-hero .lead{color:#53616a}
 .btn-primary{background:#dc002d;color:#fff;box-shadow:0 8px 24px rgba(220,0,45,.19)}
 .btn-primary:hover{background:#a90024;color:#fff}
-.btn-dark{background:#332039;color:#fff}
-.btn-dark:hover{background:#532b56;color:#fff}
-.btn-outline{border-color:#9b0032;color:#9b0032;background:#fff}
-.btn-outline:hover{background:#f9e8ef;color:#870029}
-.stats{background:#26182c}
+.btn-dark{background:#252d33;color:#fff}
+.btn-dark:hover{background:#35444e;color:#fff}
+.btn-outline{border-color:#a9002a;color:#a9002a;background:#fff}
+.btn-outline:hover{background:#f9edf0;color:#970020}
+.stats{background:#1a2329}
 .stat{border-right-color:rgba(255,255,255,.13)}
 .stat .num{color:#ffdc64}
-.stat .lab{color:#e5d9e6}
+.stat .lab{color:#d8e5e9}
 .section-alt{background:#fff}
 .pillars{gap:1rem}
-.pillar{background:#fff;border:1px solid #e7dce7;box-shadow:0 4px 18px rgba(36,21,42,.04)}
+.pillar{background:#fff;border:1px solid #e2e9ec;box-shadow:0 4px 18px rgba(19,32,40,.04)}
 .pillar:nth-child(1){border-top:4px solid #dc002d}
 .pillar:nth-child(2){border-top:4px solid #009cef}
 .pillar:nth-child(3){border-top:4px solid #35b6b4}
-.pillar b{color:#302034}
+.pillar b{color:#2b343b}
 .step::before{background:#dc002d;color:#fff}
 .progress i{background:#dc002d}
 .tab[aria-selected="true"],.seg button[aria-pressed="true"],.pill-x{
- background:#772d68;border-color:#772d68;color:#fff
+ background:#252b31;border-color:#252b31;color:#fff
 }
-.tabpanel{background:#fcf9fc}
-.badge{background:#3f2744}
-.badge.year{background:#f8eaf3;color:#70265e}
+.tabpanel{background:#f9fbfc}
+.badge{background:#2d3941}
+.badge.year{background:#ebf4f6;color:#245e65}
 .spotlight{
  background:
-  radial-gradient(420px 320px at 95% 15%,rgba(119,45,104,.48),transparent 80%),
-  linear-gradient(125deg,#24152a,#3c2046);
- color:#f4edf5;border:1px solid #6b426c;
- box-shadow:0 14px 35px rgba(36,21,42,.18)
+  radial-gradient(420px 320px at 95% 15%,rgba(38,63,74,.4),transparent 80%),
+  linear-gradient(125deg,#171b20,#2c3840);
+ color:#eff6f7;border:1px solid #465862;
+ box-shadow:0 14px 35px rgba(19,32,40,.18)
 }
 .spotlight h2,.spotlight h3{color:#fff}
 .spotlight .eyebrow{color:#ffdc64}
-.spotlight p{color:#f2eaf2}
+.spotlight p{color:#edf3f5}
 .spotlight .btn-ghost{color:#fff;border-color:rgba(255,255,255,.8)}
 .spotlight .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
-.spotlight .tag{color:#25202a}
-.avatar{background:linear-gradient(130deg,#772d68,#dc002d);box-shadow:0 0 0 2px #772d68}
-.person .role{color:#912959}
-.person{box-shadow:0 5px 19px rgba(36,21,42,.035)}
-.uni .dot{background:#772d68;color:#fff}
-input:focus,select:focus,textarea:focus{border-color:#772d68;outline-color:rgba(119,45,104,.22)}
-.chip:has(input:focus-visible){outline-color:rgba(119,45,104,.3)}
+.spotlight .tag{color:#252b31}
+.avatar{background:linear-gradient(130deg,#252b31,#dc002d);box-shadow:0 0 0 2px #252b31}
+.person .role{color:#a72841}
+.person{box-shadow:0 5px 19px rgba(19,32,40,.035)}
+.uni .dot{background:#252b31;color:#fff}
+input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(0,156,239,.18)}
+.chip:has(input:focus-visible){outline-color:rgba(0,156,239,.26)}
 .filters,.db-search-panel,.db-evidence-card,.db-document-card{
- box-shadow:0 5px 20px rgba(36,21,42,.045)
+ box-shadow:0 5px 20px rgba(19,32,40,.045)
 }
-.db-view-tabs button[aria-selected="true"]{border-bottom-color:#dc002d;color:#251b2a}
-.db-search-primary input:focus{border-color:#772d68}
-.db-active-pair{background:#f9edf5;border-left-color:#dc002d}
-.db-chip{background:#f3ecf5;color:#4d3153}
+.db-view-tabs button[aria-selected="true"]{border-bottom-color:#dc002d;color:#20282e}
+.db-search-primary input:focus{border-color:#252b31}
+.db-active-pair{background:#eaf5f7;border-left-color:#dc002d}
+.db-chip{background:#ecf4f7;color:#2b5661}
 .db-chip.strategy{background:#fff3dc;color:#744915}
-.db-chip.tactic{background:#eee7f5;color:#53348a}
-.db-full-document{background:#faf8fc}
-#mx-table thead th{background:#f3edf5}
-#mx-table tbody th{background:#fbf9fc}
-#mx-table th.db-matrix-corner{background:#ece1ed}
-.db-cell-details{background:#faf8fc}
-.news-post{border-top:4px solid #772d68;box-shadow:0 6px 20px rgba(36,21,42,.05)}
-.news-category{color:#772d68;background:#f6e9f3}
-.site-footer{background:#201625;color:#e0d7e2;border-top:5px solid #dc002d}
+.db-chip.tactic{background:#e6f1f5;color:#265a69}
+.db-full-document{background:#f8fafb}
+#mx-table thead th{background:#eaf2f5}
+#mx-table tbody th{background:#f9fbfc}
+#mx-table th.db-matrix-corner{background:#dfe9ed}
+.db-cell-details{background:#f8fafb}
+.news-post{border-top:4px solid #252b31;box-shadow:0 6px 20px rgba(19,32,40,.05)}
+.news-category{color:#252b31;background:#e8f4f7}
+.site-footer{background:#151b20;color:#d6e3e8;border-top:5px solid #dc002d}
 .site-footer h4{color:#fff}
-.site-footer a{color:#e6dce8}
+.site-footer a{color:#e5f0f3}
 .site-footer a:hover{color:#fff}
-.site-footer .legal{color:#d9cedc}
+.site-footer .legal{color:#ccd9de}
 :focus-visible{outline:3px solid #009cef;outline-offset:3px}
 @media(max-width:860px){
  .menu{background:#fff;border-bottom:2px solid #dc002d}
- .menu a{color:#302433}
+ .menu a{color:#28343a}
  .menu a[aria-current="page"]{color:#fff}
 }
 @media(prefers-reduced-motion:reduce){
  .hero-art img,.hero .logo-big{filter:none}
 }
+
+
+/* Keep former violet semantics distinguishable with blue-grey accents. */
+.db-chip.tactic{background:#e7f1f5;color:#245566}
+.db-status-explainer>div:nth-child(1){border-top-color:#35b6b4}
+.db-status-explainer>div:nth-child(2){border-top-color:#8d9fa8}
+.db-status-explainer>div:nth-child(3){border-top-color:#ffdc64}
