@@ -35,27 +35,27 @@
 
   <!-- nodes -->
   <g>
-    <circle class="pulse" cx="110" cy="340" r="9" fill="#35b6b4"/><circle cx="110" cy="340" r="9" fill="#24152a" stroke="#35b6b4" stroke-width="3"/>
+    <circle class="pulse" cx="110" cy="340" r="9" fill="#35b6b4"/><circle cx="110" cy="340" r="9" fill="#1a2329" stroke="#35b6b4" stroke-width="3"/>
     <text x="52" y="372">LOADING PORT</text>
   </g>
   <g>
-    <circle class="pulse" cx="250" cy="150" r="9" fill="#ffdc64"/><circle cx="250" cy="150" r="9" fill="#24152a" stroke="#ffdc64" stroke-width="3"/>
+    <circle class="pulse" cx="250" cy="150" r="9" fill="#ffdc64"/><circle cx="250" cy="150" r="9" fill="#1a2329" stroke="#ffdc64" stroke-width="3"/>
     <text x="196" y="128">AIS SWITCHED OFF</text>
   </g>
   <g>
-    <circle class="pulse" cx="430" cy="110" r="9" fill="#ffdc64"/><circle cx="430" cy="110" r="9" fill="#24152a" stroke="#ffdc64" stroke-width="3"/>
+    <circle class="pulse" cx="430" cy="110" r="9" fill="#ffdc64"/><circle cx="430" cy="110" r="9" fill="#1a2329" stroke="#ffdc64" stroke-width="3"/>
     <text x="378" y="88">SHIP-TO-SHIP AT SEA</text>
   </g>
   <g>
-    <circle class="pulse" cx="600" cy="230" r="9" fill="#ffdc64"/><circle cx="600" cy="230" r="9" fill="#24152a" stroke="#ffdc64" stroke-width="3"/>
+    <circle class="pulse" cx="600" cy="230" r="9" fill="#ffdc64"/><circle cx="600" cy="230" r="9" fill="#1a2329" stroke="#ffdc64" stroke-width="3"/>
     <text x="500" y="262">REAL DESTINATION</text>
   </g>
   <g>
-    <circle cx="520" cy="400" r="9" fill="#24152a" stroke="#35b6b4" stroke-width="3"/>
+    <circle cx="520" cy="400" r="9" fill="#1a2329" stroke="#35b6b4" stroke-width="3"/>
     <text x="448" y="432">DECLARED PORT</text>
   </g>
   <g>
-    <circle cx="300" cy="430" r="7" fill="#24152a" stroke="#92cbe8" stroke-width="3"/>
+    <circle cx="300" cy="430" r="7" fill="#1a2329" stroke="#92cbe8" stroke-width="3"/>
     <text x="236" y="458">SHELL COMPANY</text>
   </g>
 
