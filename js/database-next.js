@@ -4,6 +4,7 @@
  */
 (function () {
   'use strict';
+  Promise.all([window.EXPOSE_CODED_READY, window.EXPOSE_SEARCH_INDEX_READY]).then(function () {
   var D = window.EXPOSE_CODED;
   var IDX = window.EXPOSE_SEARCH_INDEX;
   var ENGINE = window.ExposeSearch;
@@ -317,9 +318,16 @@
     });
   }
   function cellValue(rowType,rowValue,colType,colValue){
-    var examples=matchingEvidence(rowType,rowValue,colType,colValue);
-    if(examples.length)return {code:1,examples:examples};
+    // The Excel workbook is authoritative for YES / NO / NO DATA. Evidence
+    // cannot override unavailable or negative status coding for an episode.
     var scopes=matrixScope();
+    var qualified=new Set(scopes.filter(function(ep){
+      return codeFor(ep,rowType,rowValue)===1 && codeFor(ep,colType,colValue)===1;
+    }).map(function(ep){return String(ep.id);}));
+    var examples=matchingEvidence(rowType,rowValue,colType,colValue).filter(function(g){
+      return qualified.has(String(g.episode));
+    });
+    if(examples.length)return {code:1,examples:examples};
     var informative=scopes.some(function(ep){
       return codeFor(ep,rowType,rowValue)!==9 && codeFor(ep,colType,colValue)!==9;
     });
@@ -496,4 +504,9 @@
     $('ev-episode').value=params.get('episode');
   activate(params.get('view')==='matrix'?'matrix':'search');
   renderEvidence();
+  }).catch(function (error) {
+    console.error('EXPOSE research data failed to load', error);
+    var view=document.getElementById('evidence-view');
+    if(view) view.insertAdjacentText('afterbegin','The research data could not load. Please refresh the page or use an up-to-date browser.');
+  });
 })();
