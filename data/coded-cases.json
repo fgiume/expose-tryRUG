@@ -1,9 +1,0 @@
-{
-  "format": "gzip",
-  "file": "coded-cases.json.gz",
-  "description": "Research data export, UTF-8 JSON gzip-compressed. Download and decompress to obtain the complete cases, episodes, variables and coded evidence records.",
-  "source": "OVERVIEW DATABASE 3.0-3.xlsx and revised 69 episode summaries",
-  "updated": "2026-11-22",
-  "original_uncompressed_bytes": 6182297,
-  "sha256": "0a97f384098ab7c7b8a5025c83b3e3f1ee1a489817b3ff34f50eae25ee3b557c"
-}

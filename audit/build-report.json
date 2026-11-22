@@ -1,0 +1,58 @@
+{
+  "episodes": 69,
+  "variables": 3843,
+  "records": 3288,
+  "documents": 69,
+  "replacedEpisodes": [
+    "4.6",
+    "4.8",
+    "5.1",
+    "5.2",
+    "5.3",
+    "8.2"
+  ],
+  "details": [
+    {
+      "episode": "4.6",
+      "oldRecords": 28,
+      "newRecords": 28,
+      "oldDocLength": 35545,
+      "newDocLength": 35494
+    },
+    {
+      "episode": "4.8",
+      "oldRecords": 140,
+      "newRecords": 139,
+      "oldDocLength": 162065,
+      "newDocLength": 163321
+    },
+    {
+      "episode": "5.1",
+      "oldRecords": 23,
+      "newRecords": 23,
+      "oldDocLength": 30840,
+      "newDocLength": 30765
+    },
+    {
+      "episode": "5.2",
+      "oldRecords": 29,
+      "newRecords": 28,
+      "oldDocLength": 26413,
+      "newDocLength": 28423
+    },
+    {
+      "episode": "5.3",
+      "oldRecords": 449,
+      "newRecords": 447,
+      "oldDocLength": 346287,
+      "newDocLength": 344657
+    },
+    {
+      "episode": "8.2",
+      "oldRecords": 212,
+      "newRecords": 211,
+      "oldDocLength": 182408,
+      "newDocLength": 180907
+    }
+  ]
+}
