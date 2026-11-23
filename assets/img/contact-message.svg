@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">Get in touch with EXPOSE</title>
+<desc id="desc">A simple icon-style illustration of an envelope carrying a research message, with symbols for questions, case suggestions and collaboration. No people.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf4f8"/><stop offset="1" stop-color="#f6f0eb"/></linearGradient>
+<filter id="sh" x="-25%" y="-25%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#172a36" flood-opacity=".12"/></filter>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#7e9eaf" opacity=".23"/></pattern>
+</defs>
+<rect width="720" height="520" rx="24" fill="url(#bg)"/>
+<rect width="720" height="520" rx="24" fill="url(#dots)"/>
+<circle cx="616" cy="94" r="118" fill="#deedf4" opacity=".75"/>
+<circle cx="85" cy="460" r="135" fill="#e7e7f0" opacity=".65"/>
+<!-- three compact floating topic icons -->
+<g fill="none" stroke="#234962" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(94 94)" filter="url(#sh)">
+<rect width="128" height="115" rx="17" fill="#fff" stroke="#c4d5df" stroke-width="3"/>
+<circle cx="64" cy="43" r="23" stroke="#dc002d"/>
+<path d="M55 35q4-14 17-7q13 10-3 21l-5 4M64 67v1" stroke="#dc002d"/>
+<path d="M30 91h68" stroke="#9ab4c2" stroke-width="5"/>
+</g>
+<g transform="translate(498 69)" filter="url(#sh)">
+<rect width="132" height="126" rx="17" fill="#fff" stroke="#c4d5df" stroke-width="3"/>
+<path d="M39 25h55l12 13v62H27V25z" fill="#e8f2f6" stroke="#234962" stroke-width="3"/>
+<path d="M94 25v15h12M41 55h48M41 70h48M41 85h32" stroke="#8faebf" stroke-width="5"/>
+<circle cx="99" cy="92" r="13" fill="#ffdc64" stroke="#dc002d" stroke-width="3"/>
+</g>
+<g transform="translate(510 354)" filter="url(#sh)">
+<rect width="135" height="109" rx="17" fill="#fff" stroke="#c4d5df" stroke-width="3"/>
+<circle cx="43" cy="46" r="13" fill="#dff1f3" stroke="#35b6b4"/>
+<circle cx="93" cy="36" r="13" fill="#dff1f3" stroke="#35b6b4"/>
+<circle cx="89" cy="78" r="13" fill="#dff1f3" stroke="#35b6b4"/>
+<path d="M56 43l24-5M53 55l24 18" stroke="#234962"/>
+</g>
+</g>
+<!-- connecting paths -->
+<g fill="none" stroke="#35b6b4" stroke-width="5" stroke-dasharray="7 12" stroke-linecap="round">
+<path d="M225 151C266 159 271 202 299 216"/>
+<path d="M500 164C474 189 455 204 438 220"/>
+<path d="M489 406C453 391 442 355 427 335"/>
+</g>
+<g fill="#dc002d"><circle cx="299" cy="216" r="7"/><circle cx="438" cy="220" r="7"/><circle cx="427" cy="335" r="7"/></g>
+<!-- central envelope/message card -->
+<g filter="url(#sh)">
+<rect x="187" y="192" width="317" height="204" rx="19" fill="#fff" stroke="#c1d2dc" stroke-width="3"/>
+<rect x="187" y="192" width="317" height="51" rx="19" fill="#173957"/>
+<path d="M187 224h317v19H187z" fill="#173957"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fff" font-weight="700" font-size="18" letter-spacing="2"><text x="210" y="224">CONTACT EXPOSE</text></g>
+<rect x="241" y="266" width="211" height="105" rx="10" fill="#e9f3f7" stroke="#244d65" stroke-width="4"/>
+<path d="M245 274l101 68 102-68" fill="none" stroke="#244d65" stroke-width="5" stroke-linejoin="round"/>
+<path d="M247 367l77-61M446 367l-76-61" fill="none" stroke="#9db8c8" stroke-width="4"/>
+<path d="M241 266l105 75 106-75" fill="none" stroke="#dc002d" stroke-width="7" stroke-linejoin="round"/>
+</g>
+<!-- small outgoing arrow -->
+<g fill="none" stroke="#dc002d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M123 351c18-22 42-33 70-35"/><path d="M176 302l18 14-15 17"/></g>
+<g fill="#fff" stroke="#234962" stroke-width="4"><circle cx="105" cy="369" r="17"/></g>
+<path d="M98 369l6 6 11-14" fill="none" stroke="#35b6b4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
