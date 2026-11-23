@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">EXPOSE research collaboration</title>
+<desc id="desc">Minimal hand-drawn style diagram of four connected research notebooks around a central EXPOSE research hub, with symbols for evidence review, comparative analysis, research methods and shared findings. No people are depicted.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1f6f8"/><stop offset="1" stop-color="#e9f1f4"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#91b0be" opacity=".22"/></pattern>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#1b303c" flood-opacity=".11"/></filter>
+</defs>
+<rect width="720" height="520" rx="24" fill="url(#bg)"/>
+<rect width="720" height="520" rx="24" fill="url(#dots)"/>
+<g fill="none" stroke="#9fb5bf" stroke-width="3" stroke-dasharray="7 10" stroke-linecap="round">
+ <path d="M270 180L182 128M450 180L540 128M270 337L182 399M450 337L540 399"/>
+</g>
+<g fill="none" stroke="#35b6b4" stroke-width="4" stroke-linecap="round"><path d="M360 176V120M360 344V400"/></g>
+<!-- Central research hub -->
+<g filter="url(#shadow)">
+ <rect x="235" y="175" width="250" height="170" rx="20" fill="#fff" stroke="#204354" stroke-width="4"/>
+ <path d="M235 195q0-20 20-20h210q20 0 20 20v26H235z" fill="#252b31"/>
+ <rect x="235" y="210" width="250" height="11" fill="#252b31"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <text x="360" y="207" font-size="16" font-weight="700" letter-spacing="3" fill="#fff">EXPOSE</text>
+ <text x="360" y="277" font-size="23" font-weight="700" fill="#252b31">SHARED RESEARCH</text>
+ <text x="360" y="302" font-size="13" letter-spacing="1.2" fill="#526a75">EVIDENCE · METHODS · FINDINGS</text>
+</g>
+<g stroke="#dc002d" fill="none" stroke-width="4" stroke-linecap="round"><path d="M309 324h102"/></g>
+<!-- Four symbolic research cards -->
+<g filter="url(#shadow)" stroke-width="3" stroke-linejoin="round">
+ <g transform="translate(80 54) rotate(-4 90 66)">
+  <rect width="180" height="132" rx="13" fill="#fff" stroke="#b9ccd5"/>
+  <path d="M20 24h76M20 40h125M20 56h99" fill="none" stroke="#96abb7" stroke-width="6" stroke-linecap="round"/>
+  <rect x="20" y="76" width="78" height="33" rx="5" fill="#e8f3f7" stroke="#bed6df"/>
+  <path d="M31 94l15-10 13 9 17-9 11 10" fill="none" stroke="#009cef" stroke-width="3"/>
+  <circle cx="135" cy="91" r="17" fill="none" stroke="#dc002d" stroke-width="5"/>
+  <path d="M147 104l14 14" stroke="#dc002d" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(464 54) rotate(4 90 66)">
+  <rect width="180" height="132" rx="13" fill="#fff" stroke="#b9ccd5"/>
+  <path d="M23 29h131" fill="none" stroke="#9eb7c1" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#dbeaf0" stroke="#a9c1cc"><rect x="23" y="51" width="37" height="50" rx="4"/><rect x="71" y="51" width="37" height="50" rx="4"/><rect x="119" y="51" width="37" height="50" rx="4"/></g>
+  <path d="M31 88l11-15 11 6M80 80l10-17 11 9M128 89l11-16 10 8" fill="none" stroke="#35b6b4" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(80 336) rotate(4 90 66)">
+  <rect width="180" height="132" rx="13" fill="#fff" stroke="#b9ccd5"/>
+  <path d="M25 23h127" fill="none" stroke="#a4b9c4" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#1f526d" stroke-width="4" stroke-linecap="round"><path d="M42 55v47M94 55v47M146 55v47M35 75h117"/></g>
+  <g fill="#dc002d"><circle cx="42" cy="55" r="7"/><circle cx="94" cy="75" r="7"/><circle cx="146" cy="102" r="7"/></g>
+ </g>
+ <g transform="translate(464 336) rotate(-4 90 66)">
+  <rect width="180" height="132" rx="13" fill="#fff" stroke="#b9ccd5"/>
+  <path d="M23 25h129" fill="none" stroke="#a4b9c4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M30 98l31-29 24 13 30-34 36 18" fill="none" stroke="#009cef" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#dc002d" stroke="none"><circle cx="30" cy="98" r="6"/><circle cx="85" cy="82" r="6"/><circle cx="115" cy="48" r="6"/><circle cx="151" cy="66" r="6"/></g>
+  <path d="M27 113h126" fill="none" stroke="#b5cbd4" stroke-width="3"/>
+ </g>
+</g>
+<g fill="#dc002d"><circle cx="270" cy="180" r="6"/><circle cx="450" cy="180" r="6"/><circle cx="270" cy="337" r="6"/><circle cx="450" cy="337" r="6"/></g>
+</svg>
