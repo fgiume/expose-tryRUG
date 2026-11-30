@@ -255,7 +255,7 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 .expose-affiliation-image img {
   display: block;
   position: absolute;
-  width: 160%;
+  width: 108%;
   max-width: none;
   height: auto;
   left: 50%;
