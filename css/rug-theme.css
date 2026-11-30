@@ -359,8 +359,8 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 }
 
 /* High-resolution team portraits: larger photographs for Irene and Francesco only. */
-.person img.avatar[src="assets/irene-profile.svg"],
-.person img.avatar[src="assets/francesco-profile.svg"] {
+.person img.avatar[src^="assets/irene-profile.svg"],
+.person img.avatar[src^="assets/francesco-profile.svg"] {
   width: 150px;
   height: 150px;
   display: block;
@@ -368,8 +368,8 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   object-position: center;
 }
 @media (max-width: 520px) {
-  .person img.avatar[src="assets/irene-profile.svg"],
-  .person img.avatar[src="assets/francesco-profile.svg"] {
+  .person img.avatar[src^="assets/irene-profile.svg"],
+  .person img.avatar[src^="assets/francesco-profile.svg"] {
     width: 140px;
     height: 140px;
   }
