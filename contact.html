@@ -20,12 +20,13 @@
       <button class="menu-toggle" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
       <ul id="menu" class="menu">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About us</a></li>
         <li><a href="our-project.html">Our project</a></li>
         <li><a href="database.html">Database</a></li>
         <li><a href="countries.html">Countries</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="about.html">About us</a></li>
         <li class="cta"><a href="contact.html" aria-current="page">Contact</a></li>
-        <li><a href="news.html">News</a></li></ul>
+      </ul>
     </div>
   </header>
 
@@ -40,7 +41,7 @@
 
     <section>
       <div class="container contact-grid">
-        <div class="form-card">
+        <div class="form-card" id="contact-form-panel">
           <form id="contact-form" action="https://formsubmit.co/expose@rug.nl" method="POST" novalidate>
             <input type="hidden" name="_subject" value="New EXPOSE website message">
             <input type="hidden" name="_template" value="table">
@@ -93,6 +94,11 @@
           <p class="small" style="margin-top:1rem">Your message will be sent to <strong>expose@rug.nl</strong>. You will receive an automatic acknowledgement by email after submission. An anti-spam verification may be required.</p>
         </div>
 
+        <div class="form-card" id="contact-email-panel" hidden>
+          <h2>Contact EXPOSE</h2>
+          <p>If you have any questions or comments, please contact us at <a href="mailto:expose@rug.nl">expose@rug.nl</a>.</p>
+        </div>
+
         <div class="contact-side">
           <div class="info"><h3>The team</h3><p>Francesco, Irene, Ana and Janina &middot; University of Groningen.</p><p><a href="mailto:expose@rug.nl">expose@rug.nl</a></p></div>
           <div class="info"><h3>Suggest a case</h3><p>Know of a Panel of Experts finding that is missing? Tell us the report number and paragraph.</p></div>
@@ -107,8 +113,7 @@
     <div class="container">
       <div class="foot">
         <div><img src="assets/logo.svg" alt="EXPOSE"><p>Experts Panels on Sanctions Evasion. A research project by Francesco, Irene, Ana and Janina, linked to the University of Groningen.</p></div>
-        <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="our-project.html">Our project</a></li><li><a href="database.html">Database</a></li>
-        <li><a href="countries.html">Countries</a></li><li><a href="contact.html">Contact</a></li><li><a href="news.html">News</a></li></ul></div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="our-project.html">Our project</a></li><li><a href="database.html">Database</a></li><li><a href="countries.html">Countries</a></li><li><a href="news.html">News</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
         <div><h4>Sources</h4><p style="font-size:.9rem">Cases are compiled from UN Panel of Experts reports and public reporting on them. Always check the original UN documents.</p></div>
       </div>
       <div class="legal"><span>&copy; <span data-year></span> EXPOSE project</span><span>Not an official UN website.</span></div>
@@ -117,6 +122,7 @@
 
   <script src="data/cases.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/contact-config.js"></script>
   <script src="js/contact.js"></script>
 </body>
 </html>
