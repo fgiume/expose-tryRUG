@@ -224,3 +224,47 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   .expose-footer-explore .expose-footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .expose-about-affiliation, .expose-project-affiliation { justify-content: center; }
 }
+
+/* About us: preserve both affiliation cards and crop the official logo beside them. */
+.expose-affiliation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 38%);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.3rem);
+  margin-top: 1.4rem;
+}
+.expose-affiliation-details {
+  min-width: 0;
+  display: grid;
+  gap: 1rem;
+}
+.expose-affiliation-details .uni {
+  margin-top: 0;
+  min-width: 0;
+}
+.expose-affiliation-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 125px;
+  overflow: hidden;
+  background: #fff;
+}
+.expose-affiliation-image img {
+  display: block;
+  position: absolute;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+@media (max-width: 860px) {
+  .expose-affiliation-grid { grid-template-columns: 1fr; }
+  .expose-affiliation-image {
+    width: min(100%, 390px);
+    height: 90px;
+    justify-self: center;
+  }
+}
