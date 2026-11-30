@@ -374,3 +374,17 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
     height: 140px;
   }
 }
+
+/* Countries detail status badges: light, readable surfaces instead of dark charcoal. */
+.cx-detail .badge.badge-panel {
+  background: #f8ded9;
+  color: #84281b;
+}
+.cx-detail .badge.badge-sanctions {
+  background: #fff0c9;
+  color: #674600;
+}
+.cx-detail .badge.badge-none {
+  background: #e7edf1;
+  color: #23313b;
+}
