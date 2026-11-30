@@ -225,12 +225,14 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   .expose-about-affiliation, .expose-project-affiliation { justify-content: center; }
 }
 
-/* Compact About us affiliation layout: original cards left, vertical university logo right. */
+/* About us: two compact affiliation cards, legible vertical logo alongside.
+   The source JPG has broad white margins; center and scale so only its ink
+   sits within the 220x218 viewport without clipping any wording. */
 .expose-affiliation-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-columns: minmax(0, 1fr) 240px;
   align-items: center;
-  gap: clamp(1.1rem, 3vw, 2.6rem);
+  gap: 1.5rem;
   margin-top: 1.4rem;
 }
 .expose-affiliation-details {
@@ -246,16 +248,16 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 .expose-affiliation-image {
   display: block;
   position: relative;
-  width: 300px;
-  height: 285px;
+  width: 220px;
+  height: 218px;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
   justify-self: center;
 }
 .expose-affiliation-image img {
   display: block;
   position: absolute;
-  width: 108%;
+  width: 300px;
   max-width: none;
   height: auto;
   left: 50%;
@@ -263,13 +265,6 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   transform: translate(-50%, -50%);
 }
 @media (max-width: 760px) {
-  .expose-affiliation-grid {
-    grid-template-columns: 1fr;
-    gap: .75rem;
-  }
-  .expose-affiliation-image {
-    width: 220px;
-    height: 206px;
-    margin: 0 auto;
-  }
+  .expose-affiliation-grid { grid-template-columns: 1fr; gap: .75rem; }
+  .expose-affiliation-image { width: 220px; height: 218px; margin: 0 auto; }
 }
