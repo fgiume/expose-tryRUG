@@ -181,7 +181,6 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   margin-top: 1.4rem;
   background: transparent;
   text-decoration: none;
-  isolation: isolate;
 }
 .site-footer .expose-footer-affiliation img {
   display: block;
