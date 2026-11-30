@@ -228,7 +228,7 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 /* Compact About us affiliation layout: original cards left, vertical university logo right. */
 .expose-affiliation-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 260px;
+  grid-template-columns: minmax(0, 1fr) 300px;
   align-items: center;
   gap: clamp(1.1rem, 3vw, 2.6rem);
   margin-top: 1.4rem;
@@ -246,8 +246,8 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 .expose-affiliation-image {
   display: block;
   position: relative;
-  width: 260px;
-  height: 245px;
+  width: 300px;
+  height: 285px;
   overflow: hidden;
   background: #fff;
   justify-self: center;
@@ -255,7 +255,7 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 .expose-affiliation-image img {
   display: block;
   position: absolute;
-  width: 148%;
+  width: 160%;
   max-width: none;
   height: auto;
   left: 50%;
