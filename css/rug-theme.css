@@ -326,3 +326,34 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
     height: 115px;
   }
 }
+
+/* Full-width institutional logo: show the artwork, not the source JPEG's blank margins. */
+.site-footer .expose-footer-institution-row {
+  margin: 2rem auto 0;
+  width: 100%;
+  justify-content: center;
+}
+.site-footer .expose-footer-institution-row .expose-footer-affiliation {
+  width: 100%;
+  max-width: none;
+  height: clamp(120px, 14vw, 190px);
+  margin: 0;
+  overflow: hidden;
+  position: relative;
+}
+.site-footer .expose-footer-institution-row .expose-footer-affiliation img {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: unset;
+}
+@media (max-width: 760px) {
+  .site-footer .expose-footer-institution-row .expose-footer-affiliation {
+    width: 100%;
+    height: clamp(80px, 15vw, 130px);
+  }
+}
