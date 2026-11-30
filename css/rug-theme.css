@@ -290,3 +290,39 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
     height: 76px;
   }
 }
+
+/* Large university mark below the footer columns on every page. */
+.expose-footer-institution-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 2rem auto 0;
+}
+.site-footer .expose-footer-institution-row .expose-footer-affiliation {
+  display: block;
+  position: relative;
+  width: min(100%, 850px);
+  height: 170px;
+  overflow: hidden;
+  background: transparent;
+  margin: 0;
+}
+.site-footer .expose-footer-institution-row .expose-footer-affiliation img {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  filter: invert(1) contrast(1.2);
+  mix-blend-mode: screen;
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .site-footer .expose-footer-institution-row .expose-footer-affiliation {
+    width: min(100%, 510px);
+    height: 115px;
+  }
+}
