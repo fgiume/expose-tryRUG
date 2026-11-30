@@ -327,16 +327,16 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   }
 }
 
-/* Full-width institutional logo: show the artwork, not the source JPEG's blank margins. */
+/* Balanced institutional logo, between the small and oversized previews. */
 .site-footer .expose-footer-institution-row {
-  margin: 2rem auto 0;
+  margin: 1.8rem auto 0;
   width: 100%;
   justify-content: center;
 }
 .site-footer .expose-footer-institution-row .expose-footer-affiliation {
-  width: 100%;
-  max-width: none;
-  height: clamp(120px, 14vw, 190px);
+  width: 78%;
+  max-width: 900px;
+  height: 145px;
   margin: 0;
   overflow: hidden;
   position: relative;
@@ -353,7 +353,7 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
 }
 @media (max-width: 760px) {
   .site-footer .expose-footer-institution-row .expose-footer-affiliation {
-    width: 100%;
-    height: clamp(80px, 15vw, 130px);
+    width: 95%;
+    height: clamp(75px, 16vw, 115px);
   }
 }
