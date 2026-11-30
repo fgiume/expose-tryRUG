@@ -268,3 +268,25 @@ input:focus,select:focus,textarea:focus{border-color:#252b31;outline-color:rgba(
   .expose-affiliation-grid { grid-template-columns: 1fr; gap: .75rem; }
   .expose-affiliation-image { width: 220px; height: 218px; margin: 0 auto; }
 }
+
+/* Enlarged shared footer affiliation and more vertical breathing room. */
+.site-footer {
+  padding-top: 3.6rem;
+  padding-bottom: 2.6rem;
+}
+.site-footer .expose-footer-affiliation {
+  width: min(100%, 470px);
+  height: 82px;
+  margin-top: 2rem;
+}
+.site-footer .legal {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+@media (max-width: 760px) {
+  .site-footer { padding-top: 2.7rem; padding-bottom: 2rem; }
+  .site-footer .expose-footer-affiliation {
+    width: min(100%, 420px);
+    height: 76px;
+  }
+}
